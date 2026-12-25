@@ -1,0 +1,24 @@
+MODEL EVALUATION REPORT
+============================================================
+Test samples: 3722 | Classes: ['Negative', 'Neutral', 'Positive']
+
+             model  accuracy  precision_macro  recall_macro  f1_macro  precision_weighted  recall_weighted  f1_weighted
+LogisticRegression    0.7845           0.7744        0.7718    0.7729               0.784           0.7845       0.7841
+     MultinomialNB    0.7649           0.7596        0.7436    0.7483               0.765           0.7649       0.7617
+
+Best model (by macro-F1): LogisticRegression
+
+              precision    recall  f1-score   support
+
+    Negative     0.8030    0.8353    0.8188      1469
+     Neutral     0.8121    0.7914    0.8016      1376
+    Positive     0.7081    0.6887    0.6983       877
+
+    accuracy                         0.7845      3722
+   macro avg     0.7744    0.7718    0.7729      3722
+weighted avg     0.7840    0.7845    0.7841      3722
+
+Analysis of best model:
+- Weakest class by recall: 'Positive' (68.9%).
+- Most frequent confusion: true 'Neutral' predicted as 'Negative' (153 samples).
+- Class imbalance (largest/smallest = 1.7x): rely on macro-F1, not accuracy alone.
